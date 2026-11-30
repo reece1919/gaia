@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "Nov 17, 2026",
+  "updatedAt": "Nov 30, 2026",
   "summaryNote": "tap for care, priorities & history",
   "recentCare": {
     "dateLabel": "NOV 17, 2026",
@@ -16234,6 +16234,128 @@
       },
       "commonNames": [
         "Trailing starburst succulent"
+      ]
+    },
+    {
+      "id": "112",
+      "name": "Sally",
+      "species": "Euphorbia pulcherrima (speckled cultivar, unconfirmed)",
+      "searchName": "sally variegated speckled poinsettia",
+      "searchSpecies": "Euphorbia pulcherrima poinsettia Jingle Bells type cultivar unconfirmed",
+      "status": "Good",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-11-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NAME CONFIRMED"
+        },
+        {
+          "style": "",
+          "label": "FLOWERING"
+        },
+        {
+          "style": "",
+          "label": "CULTIVAR UNCONFIRMED"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Keep in bright indirect light away from cold drafts; inspect for pests and check pot moisture before watering.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Nov 30, 2026 photo observation:</strong> Red bracts with cream flecking, mostly green foliage and a few pale leaves. Overall appears in good condition; roots and pest status not assessed. Cultivar resembles Jingle Bells types but is not verified.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Bright indirect light; protect from cold windows and abrupt changes in exposure.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Water thoroughly when the top inch of medium feels dry, then let excess water drain. Avoid standing water.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "Well-drained houseplant potting medium; existing substrate not verified.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "Leaf drop, prolonged wetness, cold drafts and whiteflies. Milky sap can irritate skin.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ID CONFIDENCE",
+          "bodyHtml": "Species visually consistent with poinsettia; exact cultivar unconfirmed.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entered",
+            "valueHtml": "Nov 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition date",
+            "valueHtml": "Not supplied; added field uses catalog entry date",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Sally · confirmed by owner Nov 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Nov 30, 2026 · Catalog accession:</strong> Owner confirmed the name Sally. User-supplied photograph reviewed; no physical care action or acquisition date inferred. Photo not published."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Top ~1″ dry",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Poinsettia",
+        "Variegated poinsettia"
       ]
     }
   ],
