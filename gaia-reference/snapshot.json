@@ -2,13 +2,13 @@
   "schema_version": 1,
   "read_only": true,
   "source": "GAIA owner-approved reference snapshot",
-  "generated_at": "2026-12-01T07:43:41.090Z",
-  "synced_at": "2026-12-01T07:43:41.129472+00:00",
+  "generated_at": "2026-12-02T09:01:58.922Z",
+  "synced_at": "2026-12-02T09:02:04.714540+00:00",
   "plant_count": 110,
   "comparison_ready_count": 52,
-  "comparison_candidate_count": 90,
-  "uploaded_photo_count": 95,
-  "exported_photo_count": 95,
+  "comparison_candidate_count": 91,
+  "uploaded_photo_count": 96,
+  "exported_photo_count": 96,
   "catalog_reference_count": 65,
   "unavailable_sections": [],
   "plants": [
@@ -2427,6 +2427,18 @@
       "species": "Philodendron hederaceum",
       "reference_photo": "24-phil-heartleaf-philodendron.jpg",
       "latest_photo": {
+        "id": "d9d3b44b-8f86-41a0-8d14-bb2ec725cf84",
+        "plant_id": "24",
+        "taken_on": "2026-12-01",
+        "created_at": "2026-12-01T19:59:43.391742+00:00",
+        "caption": "Phil climbing his spiral moss pole.",
+        "analysis_status": "pending",
+        "analysis_summary": "",
+        "analysis_findings": [],
+        "analyzed_at": null,
+        "snapshot_image": "gaia-reference/photos/24-c2356069e9-latest_photo.webp"
+      },
+      "previous_photo": {
         "id": "f6ffcbcd-b252-49f8-a54a-1638ebfbaa54",
         "plant_id": "24",
         "taken_on": "2026-11-05",
@@ -2436,61 +2448,29 @@
         "analysis_summary": "",
         "analysis_findings": [],
         "analyzed_at": null,
-        "snapshot_image": "gaia-reference/photos/24-c2356069e9-latest_photo.webp"
-      },
-      "previous_photo": {
-        "id": "b6866ddb-0d67-4eed-8221-a95654ddc4c2",
-        "plant_id": "24",
-        "taken_on": "2026-10-18",
-        "created_at": "2026-10-21T04:41:08.572779+00:00",
-        "caption": "",
-        "analysis_status": "reviewed",
-        "analysis_summary": "Phil retains a fairly full green canopy on October 18 compared with October 14, but a pale yellow-tan forward leaf and the previously noted brown-marked leaf merit tracking. Different leaf orientation and backlighting prevent proving patch expansion or a new deficiency. The undated catalog also shows a leafy trailing plant. The profile records mites and an October 10 bath; clearance and current moisture are not synced.",
-        "analysis_findings": [
-          {
-            "kind": "trend",
-            "text": "uncertain"
-          },
-          {
-            "kind": "observation",
-            "text": "Numerous green heart-shaped leaves remain around the pot in both journal views."
-          },
-          {
-            "kind": "observation",
-            "text": "The latest view shows a pale forward-facing leaf with a tan area and a separate left leaf with a brown mark."
-          },
-          {
-            "kind": "observation",
-            "text": "Leaves shift orientation between views, preventing reliable comparison of lesion size or total leaf loss."
-          },
-          {
-            "kind": "care",
-            "text": "Inspect the leaf with the localized brown patch and nearby foliage for spreading damage.",
-            "reason": "This existing open checklist covers the visible uncertainty; also examine undersides because mite clearance remains unconfirmed.",
-            "urgency": "monitor"
-          },
-          {
-            "kind": "comparison_source",
-            "text": "Earlier private photo: 59f3a553-376c-414c-8b97-26dd6546cdf3 versus newer private photo: b6866ddb-0d67-4eed-8221-a95654ddc4c2"
-          }
-        ],
-        "analyzed_at": "2026-10-23T17:31:26.605+00:00",
         "snapshot_image": "gaia-reference/photos/24-c2356069e9-previous_photo.webp"
       },
       "photos": [
+        {
+          "id": "d9d3b44b-8f86-41a0-8d14-bb2ec725cf84",
+          "taken_on": "2026-12-01",
+          "created_at": "2026-12-01T19:59:43.391742+00:00",
+          "analysis_status": "pending",
+          "snapshot_image": "gaia-reference/photos/24-c2356069e9-latest_photo.webp"
+        },
         {
           "id": "f6ffcbcd-b252-49f8-a54a-1638ebfbaa54",
           "taken_on": "2026-11-05",
           "created_at": "2026-11-06T05:03:46.54739+00:00",
           "analysis_status": "pending",
-          "snapshot_image": "gaia-reference/photos/24-c2356069e9-latest_photo.webp"
+          "snapshot_image": "gaia-reference/photos/24-c2356069e9-previous_photo.webp"
         },
         {
           "id": "b6866ddb-0d67-4eed-8221-a95654ddc4c2",
           "taken_on": "2026-10-18",
           "created_at": "2026-10-21T04:41:08.572779+00:00",
           "analysis_status": "reviewed",
-          "snapshot_image": "gaia-reference/photos/24-c2356069e9-previous_photo.webp"
+          "snapshot_image": "gaia-reference/photos/24-c2356069e9-history-b6866ddb-0d67-4eed-8221-a95654ddc4c2.webp"
         },
         {
           "id": "59f3a553-376c-414c-8b97-26dd6546cdf3",
@@ -2529,12 +2509,18 @@
       "comparison": {
         "ready": true,
         "latest_image": "gaia-reference/photos/24-c2356069e9-latest_photo.webp",
-        "latest_captured_on": "2026-11-05",
+        "latest_captured_on": "2026-12-01",
         "candidates": [
           {
             "source": "journal",
-            "captured_on": "2026-10-18",
+            "captured_on": "2026-11-05",
             "image": "gaia-reference/photos/24-c2356069e9-previous_photo.webp",
+            "photo_id": "f6ffcbcd-b252-49f8-a54a-1638ebfbaa54"
+          },
+          {
+            "source": "journal",
+            "captured_on": "2026-10-18",
+            "image": "gaia-reference/photos/24-c2356069e9-history-b6866ddb-0d67-4eed-8221-a95654ddc4c2.webp",
             "photo_id": "b6866ddb-0d67-4eed-8221-a95654ddc4c2"
           },
           {
