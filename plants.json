@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "Nov 30, 2026",
+  "updatedAt": "Dec 1, 2026",
   "summaryNote": "tap for care, priorities & history",
   "recentCare": {
     "dateLabel": "NOV 17, 2026",
@@ -16356,6 +16356,854 @@
       "commonNames": [
         "Poinsettia",
         "Variegated poinsettia"
+      ]
+    },
+    {
+      "id": "113",
+      "name": "Midas",
+      "species": "Tillandsia sp. (xerographica-type, identification provisional)",
+      "searchName": "midas air plant",
+      "searchSpecies": "Tillandsia sp. (xerographica-type, identification provisional)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-01",
+      "tags": [
+        {
+          "style": "",
+          "label": "NAME CONFIRMED"
+        },
+        {
+          "style": "",
+          "label": "NEW ADDITION"
+        },
+        {
+          "style": "",
+          "label": "IDENTITY PROVISIONAL"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Provide bright indirect light and airflow; monitor green tissue and base firmness.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Dec 1, 2026 census:</strong> Yellow-dyed air plant; owner reported yellow dye washing off during a bath and green tissue visible at the center.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Bright indirect light; office light may require supplementation.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Soak or rinse as needed, then shake off water and dry completely with airflow. Adjust frequency to drying conditions.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "No soil; open, ventilated support.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "Trapped water, soft base, persistent dehydration; dye can obscure condition.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ID CONFIDENCE",
+          "bodyHtml": "Based on owner report and census photographs; exact species or cultivar not independently verified.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entered",
+            "valueHtml": "Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition date",
+            "valueHtml": "Exact date unconfirmed; added field uses catalog entry date",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Midas · confirmed by owner Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 1, 2026 · Census accession:</strong> Owner confirmed name and admission to permanent collection. No completed care event inferred or photo published."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "air-plant",
+        "light": "bright-indirect",
+        "water": "soak",
+        "waterLabel": "Soak as needed; dry fully",
+        "soil": "no-soil"
+      },
+      "commonNames": [
+        "Air plant"
+      ]
+    },
+    {
+      "id": "114",
+      "name": "Astarion",
+      "species": "Philodendron sp. (cultivar unconfirmed)",
+      "searchName": "astarion philodendron",
+      "searchSpecies": "Philodendron sp. (cultivar unconfirmed)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-01",
+      "tags": [
+        {
+          "style": "",
+          "label": "NAME CONFIRMED"
+        },
+        {
+          "style": "",
+          "label": "NEW ADDITION"
+        },
+        {
+          "style": "",
+          "label": "IDENTITY PROVISIONAL"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Continue acclimation and quarantine; inspect leaves and roots as needed.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Dec 1, 2026 census:</strong> Clearance acquisition with reddish stems and climbing foliage, photographed on a support; exact cultivar and roots unverified.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Bright indirect light.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Water when the upper medium begins to dry; drain well.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "Airy aroid mix; existing substrate unverified.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "Pests, stem or root softening, leaf loss.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ID CONFIDENCE",
+          "bodyHtml": "Based on owner report and census photographs; exact species or cultivar not independently verified.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entered",
+            "valueHtml": "Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition date",
+            "valueHtml": "Exact date unconfirmed; added field uses catalog entry date",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Astarion · confirmed by owner Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 1, 2026 · Census accession:</strong> Owner confirmed name and admission to permanent collection. No completed care event inferred or photo published."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "aroid",
+        "light": "bright-indirect",
+        "water": "one-two",
+        "waterLabel": "1–2″ dry",
+        "soil": "chunky"
+      },
+      "commonNames": [
+        "Philodendron"
+      ]
+    },
+    {
+      "id": "115",
+      "name": "Fawkes",
+      "species": "Hippeastrum hybrid (cultivar unconfirmed)",
+      "searchName": "fawkes waxed amaryllis amaryllis",
+      "searchSpecies": "Hippeastrum hybrid (cultivar unconfirmed)",
+      "status": "Good",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-01",
+      "tags": [
+        {
+          "style": "",
+          "label": "NAME CONFIRMED"
+        },
+        {
+          "style": "",
+          "label": "NEW ADDITION"
+        },
+        {
+          "style": "",
+          "label": "IDENTITY PROVISIONAL"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Enjoy bloom; assess whether the wax and support can be removed safely afterward to encourage long-term bulb recovery.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Dec 1, 2026 census:</strong> Wax-coated bulb with emerging green shoots; viability of roots and exact cultivar unverified.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Bright indirect light; rotate if leaning.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Do not water a sealed waxed bulb. After removing wax and potting a viable bulb, water sparingly until growth and roots establish.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "No soil while waxed; after conversion use a draining bulb potting mix with upper bulb exposed.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "Bulb softening, rot, desiccation; keep away from pets.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ID CONFIDENCE",
+          "bodyHtml": "Based on owner report and census photographs; exact species or cultivar not independently verified.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entered",
+            "valueHtml": "Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition date",
+            "valueHtml": "Exact date unconfirmed; added field uses catalog entry date",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Fawkes · confirmed by owner Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 1, 2026 · Census accession:</strong> Owner confirmed name and admission to permanent collection. No completed care event inferred or photo published."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "fully-dry",
+        "waterLabel": "No water while waxed",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Waxed amaryllis",
+        "Amaryllis"
+      ]
+    },
+    {
+      "id": "116",
+      "name": "Luna",
+      "species": "Streptocarpus sect. Saintpaulia (African violet; cultivar unconfirmed)",
+      "searchName": "luna african violet",
+      "searchSpecies": "Streptocarpus sect. Saintpaulia (African violet; cultivar unconfirmed)",
+      "status": "Good",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-01",
+      "tags": [
+        {
+          "style": "",
+          "label": "NAME CONFIRMED"
+        },
+        {
+          "style": "",
+          "label": "NEW ADDITION"
+        },
+        {
+          "style": "",
+          "label": "IDENTITY PROVISIONAL"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Maintain stable moisture and bright indirect light; inspect for pests during acclimation.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Dec 1, 2026 census:</strong> Owner retained light blue-purple flowering specimen; cultivar unconfirmed.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Bright indirect light; avoid hot direct sun.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Water when surface starts to dry; avoid prolonged saturation and water standing in the crown.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "Light, airy African violet mix with drainage.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "Crown rot, cold water spotting, wilting, pests.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ID CONFIDENCE",
+          "bodyHtml": "Based on owner report and census photographs; exact species or cultivar not independently verified.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entered",
+            "valueHtml": "Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition date",
+            "valueHtml": "Exact date unconfirmed; added field uses catalog entry date",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Luna · confirmed by owner Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 1, 2026 · Census accession:</strong> Owner confirmed name and admission to permanent collection. No completed care event inferred or photo published."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "half-one",
+        "waterLabel": "Surface begins drying",
+        "soil": "moisture"
+      },
+      "commonNames": [
+        "African violet"
+      ]
+    },
+    {
+      "id": "117",
+      "name": "Vesper",
+      "species": "Streptocarpus sect. Saintpaulia (African violet; cultivar unconfirmed)",
+      "searchName": "vesper african violet",
+      "searchSpecies": "Streptocarpus sect. Saintpaulia (African violet; cultivar unconfirmed)",
+      "status": "Good",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-01",
+      "tags": [
+        {
+          "style": "",
+          "label": "NAME CONFIRMED"
+        },
+        {
+          "style": "",
+          "label": "NEW ADDITION"
+        },
+        {
+          "style": "",
+          "label": "IDENTITY PROVISIONAL"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Maintain stable moisture and bright indirect light; inspect for pests during acclimation.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Dec 1, 2026 census:</strong> Owner retained reddish-magenta flowering specimen; cultivar unconfirmed.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Bright indirect light; avoid hot direct sun.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Water when surface starts to dry; avoid prolonged saturation and water standing in the crown.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "Light, airy African violet mix with drainage.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "Crown rot, cold water spotting, wilting, pests.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ID CONFIDENCE",
+          "bodyHtml": "Based on owner report and census photographs; exact species or cultivar not independently verified.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entered",
+            "valueHtml": "Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition date",
+            "valueHtml": "Exact date unconfirmed; added field uses catalog entry date",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Vesper · confirmed by owner Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 1, 2026 · Census accession:</strong> Owner confirmed name and admission to permanent collection. No completed care event inferred or photo published."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "half-one",
+        "waterLabel": "Surface begins drying",
+        "soil": "moisture"
+      },
+      "commonNames": [
+        "African violet"
+      ]
+    },
+    {
+      "id": "118",
+      "name": "Bossk",
+      "species": "Pelargonium 'Torento' (reported cultivar)",
+      "searchName": "bossk scented geranium",
+      "searchSpecies": "Pelargonium 'Torento' (reported cultivar)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-01",
+      "tags": [
+        {
+          "style": "",
+          "label": "NAME CONFIRMED"
+        },
+        {
+          "style": "",
+          "label": "NEW ADDITION"
+        },
+        {
+          "style": "",
+          "label": "IDENTITY PROVISIONAL"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Check moisture and growing tips; remove fully dry foliage if needed and allow recovery before heavy pruning.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Dec 1, 2026 census:</strong> Recently acquired scented geranium. One of the two new geraniums experienced severe drying during the owner's absence; individual affected cultivar not established.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Very bright light; acclimate to direct sun.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Water thoroughly after the upper medium dries; avoid standing water.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "Free-draining potting mix.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "Drought stress, prolonged saturation, stem dieback.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ID CONFIDENCE",
+          "bodyHtml": "Based on owner report and census photographs; exact species or cultivar not independently verified.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entered",
+            "valueHtml": "Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition date",
+            "valueHtml": "Exact date unconfirmed; added field uses catalog entry date",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Bossk · confirmed by owner Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 1, 2026 · Census accession:</strong> Owner confirmed name and admission to permanent collection. No completed care event inferred or photo published."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "very-bright",
+        "water": "one-two",
+        "waterLabel": "1–2″ dry",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Scented geranium"
+      ]
+    },
+    {
+      "id": "119",
+      "name": "IG-88",
+      "species": "Pelargonium 'Schottesham Pet' (reported cultivar)",
+      "searchName": "ig-88 scented geranium",
+      "searchSpecies": "Pelargonium 'Schottesham Pet' (reported cultivar)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-01",
+      "tags": [
+        {
+          "style": "",
+          "label": "NAME CONFIRMED"
+        },
+        {
+          "style": "",
+          "label": "NEW ADDITION"
+        },
+        {
+          "style": "",
+          "label": "IDENTITY PROVISIONAL"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Check moisture and growing tips; remove fully dry foliage if needed and allow recovery before heavy pruning.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Dec 1, 2026 census:</strong> Recently acquired scented geranium. One of the two new geraniums experienced severe drying during the owner's absence; individual affected cultivar not established.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Very bright light; acclimate to direct sun.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Water thoroughly after the upper medium dries; avoid standing water.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "Free-draining potting mix.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "Drought stress, prolonged saturation, stem dieback.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ID CONFIDENCE",
+          "bodyHtml": "Based on owner report and census photographs; exact species or cultivar not independently verified.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entered",
+            "valueHtml": "Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition date",
+            "valueHtml": "Exact date unconfirmed; added field uses catalog entry date",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "IG-88 · confirmed by owner Dec 1, 2026",
+            "style": ""
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 1, 2026 · Census accession:</strong> Owner confirmed name and admission to permanent collection. No completed care event inferred or photo published."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "very-bright",
+        "water": "one-two",
+        "waterLabel": "1–2″ dry",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Scented geranium"
       ]
     }
   ],
