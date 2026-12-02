@@ -6,6 +6,7 @@
   const loading = document.getElementById("loading");
   const search = document.getElementById("search");
   let cards = [];
+  const plantsById = new Map();
 
   const esc = value => String(value ?? "").replace(/[&<>"']/g, c =>
     ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -144,6 +145,12 @@
       fact("Typical propagation", profile.propagation) +
       '</dl>' +
       (profile.trait ? '<p class="species-guide-trait">' + esc(profile.trait) + '</p>' : '') +
+      (library.careTopics ? '<div class="species-guide-codex">' +
+        '<label>Botanical Codex <select class="species-care-topic">' +
+        '<option value="">Choose a care topic</option>' +
+        Object.entries(library.careTopics).map(([key, label]) =>
+          '<option value="' + esc(key) + '">' + esc(label) + '</option>').join("") +
+        '</select></label><div class="species-care-result" aria-live="polite"></div></div>' : "") +
       '<div class="species-guide-footer">' +
       '<a href="' + esc(searchUrl) + '" target="_blank" rel="noopener noreferrer">Research this taxon at Kew ↗</a>' +
       '<small>General species information, not a confirmed identification or a replacement for this plant’s care record. ' +
@@ -259,6 +266,7 @@
       if (!data || !Array.isArray(data.plants) || !data.plants.length)
         throw new Error("The plant data file was empty or invalid.");
       const fragment = document.createDocumentFragment();
+      for (const plant of data.plants) plantsById.set(plant.id, plant);
       cards = data.plants.map(makeCard);
       cards.forEach(card => fragment.appendChild(card));
       grid.appendChild(fragment);
@@ -283,6 +291,35 @@
     if (!output) return;
     output.hidden = !output.hidden;
     button.setAttribute("aria-expanded", String(!output.hidden));
+  });
+
+  grid.addEventListener("change", async event => {
+    const control = event.target.closest(".species-care-topic");
+    if (!control) return;
+    const topic = control.value;
+    const panel = control.closest(".species-guide-codex");
+    const output = panel.querySelector(".species-care-result");
+    const plant = plantsById.get(control.closest(".card").dataset.plantId);
+    const request = {};
+    panel.careRequest = request;
+    output.textContent = topic ? "Loading reviewed guidance…" : "";
+    if (!topic) return;
+    try {
+      const result = await window.GAIA_SPECIES_GUIDE.lookupCare({plant, topic});
+      if (panel.careRequest !== request) return;
+      if (result.status !== "ok") {
+        output.textContent = result.notice;
+        return;
+      }
+      output.innerHTML = '<p><strong>' + esc(result.subject.name) + '</strong> · ' +
+        esc(result.scope) + '</p><p>' + esc(result.text) + '</p>' +
+        '<small>Confidence: ' + esc(result.confidence) + ' · Reviewed ' + esc(result.reviewedOn) + '</small>' +
+        '<ul>' + result.sources.map(source => '<li><a href="' + esc(source.url) +
+          '" target="_blank" rel="noopener noreferrer">' + esc(source.publisher + " · " + source.title) +
+          '</a></li>').join("") + '</ul>';
+    } catch {
+      if (panel.careRequest === request) output.textContent = "Codex guidance is unavailable. The existing plant guide is still available below.";
+    }
   });
 
   // The card shortcut opens the reference directly, without toggling the entire plant card closed.

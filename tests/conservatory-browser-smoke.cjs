@@ -6,7 +6,7 @@ const http=require("node:http");
 const assert=require("node:assert/strict");
 const {chromium}=require("playwright");
 const root=path.resolve(__dirname,"..");
-const types={".html":"text/html",".js":"application/javascript",".json":"application/json",".css":"text/css",".svg":"image/svg+xml",".png":"image/png",".webmanifest":"application/manifest+json"};
+const types={".html":"text/html",".js":"application/javascript",".mjs":"application/javascript",".json":"application/json",".css":"text/css",".svg":"image/svg+xml",".png":"image/png",".webmanifest":"application/manifest+json"};
 const server=http.createServer((req,res)=>{
   let pathname;
   try{pathname=decodeURIComponent(new URL(req.url,"http://localhost").pathname);}catch{res.writeHead(400).end();return;}
@@ -23,7 +23,7 @@ async function run(){
   let browser;
   try{
     const url="http://127.0.0.1:"+server.address().port+"/";
-    browser=await chromium.launch({headless:true});
+    browser=await chromium.launch({headless:true,executablePath:process.env.CONSERVATORY_CHROMIUM || undefined});
     const page=await browser.newPage({viewport:{width:390,height:844}});
     const errors=[];
     page.on("pageerror",e=>errors.push(e.message));
@@ -36,6 +36,18 @@ async function run(){
       window.GAIA_SUPABASE={};
     });
     await page.goto(url,{waitUntil:"domcontentloaded"});
+    await page.waitForSelector('.card[data-plant-id="24"] .species-care-topic',{state:"attached"});
+    // Exercise the existing card and its actual lazy module, independent of default journal visibility.
+    const careReply = page.waitForResponse(response => response.url().includes("/species-care.mjs?"));
+    await page.locator('.card[data-plant-id="24"] .species-care-topic').evaluate(control => {
+      control.value = "propagation";
+      control.dispatchEvent(new Event("change",{bubbles:true}));
+    });
+    assert.equal((await careReply).status(),200);
+    const codexReply = page.locator('.card[data-plant-id="24"] .species-care-result');
+    await codexReply.locator("a").first().waitFor({state:"attached"});
+    assert.match(await codexReply.textContent(),/Philodendron hederaceum.*Species reference.*node/);
+    assert.match(await codexReply.locator("a").first().getAttribute("href"),/^https:\/\/plants\.ces\.ncsu\.edu/);
     await page.waitForFunction(()=>Boolean(window.CONSERVATORY_DICTATION&&window.GAIA_CARE),{timeout:20000});
     // Navigate the real three-tab hub on mobile; learning sections must not
     // replace or lose the existing care form and plant card DOM nodes.

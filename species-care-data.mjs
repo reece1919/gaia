@@ -1,0 +1,140 @@
+/* Public horticultural references for the existing GAIA species guide. */
+const nc = (slug, title) => ({
+  title, publisher: "NC State Extension",
+  url: "https://plants.ces.ncsu.edu/plants/" + slug + "/",
+});
+const ref = (title, publisher, url) => ({title, publisher, url});
+export const sources = {
+  pothos: nc("epipremnum-aureum", "Epipremnum aureum"),
+  heartleaf: nc("philodendron-hederaceum", "Philodendron hederaceum"),
+  monstera: nc("monstera-deliciosa", "Monstera deliciosa"),
+  lucky: nc("dracaena-sanderiana", "Dracaena sanderiana"),
+  corn: nc("dracaena-fragrans", "Dracaena fragrans"),
+  aglaonema: nc("aglaonema", "Aglaonema"),
+  zebrina: nc("tradescantia-zebrina", "Tradescantia zebrina"),
+  tradescantia: nc("tradescantia", "Tradescantia"),
+  guzmania: nc("guzmania", "Guzmania"),
+  bromeliads: ref("Bromeliads at a Glance", "UF/IFAS Extension", "https://ask.ifas.ufl.edu/publication/ep337"),
+  orchids: ref("Phalaenopsis Culture Sheet", "American Orchid Society", "https://www.aos.org/orchid-care/care-sheets/phalaenopsis-culture-sheet"),
+  orchidHome: ref("Growing Moth Orchids at Home", "Iowa State University Extension", "https://www.extension.iastate.edu/news/yard-and-garden-growing-moth-orchids-home"),
+  keiki: ref("What is growing on the flower stem?", "American Orchid Society", "https://www.aos.org/orchid-care/what-is-growing-on-the-flower-stem"),
+  hoya: ref("How to grow hoya", "Royal Horticultural Society", "https://www.rhs.org.uk/plants/hoya/how-to-grow"),
+  rex: ref("Begonias as Houseplants", "Royal Horticultural Society", "https://www.rhs.org.uk/plants/begonias/houseplants"),
+  rexHome: ref("Rex Begonia", "UConn Home Garden Education Office", "https://homegarden.cahnr.uconn.edu/factsheets/rex-begonia/"),
+  ruby: ref("Crassothonna capensis", "Royal Horticultural Society", "https://www.rhs.org.uk/plants/353589/crassothonna-capensis/details"),
+  succulents: ref("Growing Succulents Indoors", "Iowa State University Extension", "https://yardandgarden.extension.iastate.edu/how-to/growing-succulents-indoors"),
+  feed: ref("Indoor Plants: Fertilizing, Containers and Light Requirements", "Clemson Cooperative Extension", "https://hgic.clemson.edu/factsheet/indoor-plants-cleaning-fertilizing-containers-light-requirements/"),
+  media: ref("Indoor Plants: Soil Mixes", "Clemson Cooperative Extension", "https://hgic.clemson.edu/factsheet/indoor-plants-soil-mixes/"),
+};
+
+const reviewedOn = "2026-12-02";
+const care = (text, ...sourceIds) => ({text, sourceIds, confidence: "high", reviewedOn});
+const context = (text, ...sourceIds) => ({...care(text, ...sourceIds), confidence: "moderate"});
+const profile = (name, rank, aliases, topics) => ({subject: {name, rank}, aliases, topics});
+
+export const profiles = {
+  pothos: profile("Epipremnum aureum", "species", ["golden pothos", "marble queen pothos", "Epipremnum aureum 'Marble Queen'"], {
+    light: care("Aim for bright, filtered light. The species tolerates lower light, but variegated forms tend to lose contrast there.", "pothos"),
+    watering: care("Let the potting mix dry between waterings, then water thoroughly and empty the saucer. Check the mix rather than watering by the calendar.", "pothos", "feed"),
+    substrate: care("Use a loose, well-draining indoor mix in a pot with drainage. Add aeration if the mix stays wet well after watering.", "pothos", "media"),
+    fertilization: care("Feed lightly during active growth. NC State suggests about every other month; pause when growth stalls in low winter light.", "pothos"),
+    propagation: care("Take a vine cutting with at least one node. Root the node in water or a suitable cutting mix and keep leaves above the water or medium.", "pothos", "media"),
+    problems: care("Check for wet-medium rot with dark margins or widespread yellowing. Weak variegation can indicate low light; inspect nodes for mealybugs or scale.", "pothos"),
+  }),
+  heartleaf: profile("Philodendron hederaceum", "species", ["heartleaf philodendron"], {
+    light: care("Give medium to bright indirect light. Low light is tolerated, but avoid hot sun on the leaves.", "heartleaf"),
+    watering: care("Keep the mix lightly moist during growth without keeping it saturated. Water less often when growth and drying slow.", "heartleaf"),
+    substrate: care("Use an aerated indoor potting mix with good drainage. The roots should receive both moisture and air.", "heartleaf", "media"),
+    fertilization: context("Use a houseplant feed sparingly while the vine is making new growth. Reduce or pause feeding if light or growth drops.", "heartleaf", "feed"),
+    propagation: care("Use a stem section with a node; a leaf and petiole alone do not provide the necessary stem growing point.", "heartleaf"),
+    problems: care("Overly wet mix can cause root rot. Inspect for mites, mealybugs, scale or aphids before attributing leaf damage to watering alone.", "heartleaf"),
+  }),
+  monstera: profile("Monstera deliciosa", "species", ["Monstera deliciosa 'Thai Constellation'", "Thai Constellation monstera"], {
+    light: care("Give bright filtered light. Variegated cultivars may need a brighter placement than green plants, while harsh direct sun can scorch leaves.", "monstera"),
+    watering: care("Soak and drain the pot, then let roughly the upper quarter to third of the mix dry before watering again. Adjust for pot size and drying rate.", "monstera"),
+    substrate: care("Use a loose, well-draining container mix. Add bark or perlite where a dense mix dries too slowly, and use a container with drainage.", "monstera", "media"),
+    fertilization: context("Feed a healthy plant modestly while leaves are actively developing. Reduce feeding in lower light or when growth stalls.", "monstera", "feed"),
+    propagation: care("Use a stem cutting with a viable node, or air-layer a node before separating it. A standalone leaf and petiole cannot make a new vine.", "monstera"),
+    problems: context("Check light and maturity before treating plain young leaves as a problem. Inspect consistently wet mix and roots if leaves yellow or wilt.", "monstera", "media"),
+  }),
+  orchid: profile("Phalaenopsis", "genus", ["moth orchid"], {
+    light: care("Use bright indirect light or suitable supplemental light. Persistently low light can prevent reblooming.", "orchids", "orchidHome"),
+    watering: care("Water thoroughly as the medium approaches dry, then let it drain. Bark dries faster than sphagnum. Keep standing water out of the crown.", "orchids", "orchidHome"),
+    substrate: care("Use a porous epiphytic orchid mix such as bark. Replace decomposed compact mix, and size the pot to the root mass rather than the leaves.", "orchidHome", "orchids"),
+    fertilization: care("Feed with dilute orchid or balanced fertilizer during active growth, reducing frequency in cool or dim conditions. Avoid salt buildup.", "orchidHome", "orchids"),
+    propagation: care("If a keiki develops, wait for a usable root system before separating it. Ordinary leaf cuttings are unsuitable for this genus.", "keiki", "orchids"),
+    problems: care("Wet, airless media favors root rot, while standing water between leaves risks crown rot. Check root condition and light before interpreting wilting or failure to rebloom.", "orchids", "orchidHome"),
+  }),
+  guzmania: profile("Guzmania", "genus", ["Guzmania hybrid"], {
+    light: care("Keep common indoor Guzmania in bright filtered light. Protect the rosette from harsh midday sun.", "guzmania", "bromeliads"),
+    watering: care("For tank-forming Guzmania, give the cup clean water and flush it periodically. Keep the rooting mix free draining rather than continuously wet.", "guzmania", "bromeliads"),
+    substrate: care("Use a light, fast-draining bromeliad or epiphytic mix. Avoid compact garden soil that keeps the base wet.", "guzmania", "bromeliads"),
+    fertilization: context("Feed sparingly with a dilute soluble product during growth. Avoid adding concentrated fertilizer to the cup.", "bromeliads", "feed"),
+    propagation: care("Separate a well-developed basal pup, or leave pups attached for a fuller clump. The parent rosette flowers once.", "guzmania", "bromeliads"),
+    problems: care("Fading bracts and gradual parent decline after flowering are expected. Sour cup water or a soggy base warrants checking water freshness and drainage.", "guzmania", "bromeliads"),
+  }),
+  luckybamboo: profile("Dracaena sanderiana", "species", ["lucky bamboo"], {
+    light: care("Give bright indirect light and avoid hot direct sun. Growth is slower in low light.", "lucky"),
+    watering: care("For water culture, replace the water weekly and use chlorine-free water. For a potted plant, keep the mix lightly moist without leaving the pot standing in water.", "lucky"),
+    substrate: care("It can grow in water with clean pebbles for support or in a moist but draining container mix. These are separate care setups.", "lucky", "media"),
+    fertilization: care("Use weak liquid feed if growing in water. Avoid concentrated fertilizer in a small vase; for soil culture, feed lightly during growth.", "lucky", "feed"),
+    propagation: care("Propagate from healthy stem or cane cuttings. Remove damaged tissue from consideration and use healthy material.", "lucky"),
+    problems: care("Yellowing with a soft cane can indicate rot; in water, check freshness and look for deteriorating tissue. Inspect for scale, mites or mealybugs.", "lucky"),
+  }),
+  cornplant: profile("Dracaena fragrans", "species", ["corn plant", "Dracaena fragrans 'Massangeana'"], {
+    light: care("Use moderate to bright filtered light. Hot direct sun can burn leaves, and very dim light can narrow new growth.", "corn"),
+    watering: care("Keep the mix moderately moist during growth, with drainage, and water less when growth slows. Check water quality if tip burn persists.", "corn"),
+    substrate: care("Use a commercial indoor potting mix and a pot with drainage holes. Do not leave the root ball sitting in drained water.", "corn", "media"),
+    fertilization: context("Feed lightly during growth and avoid excess salts. Skip routine feeding when the plant is growing very slowly.", "corn", "feed"),
+    propagation: care("Use healthy stem or cane cuttings. The leaf alone is not equivalent to a cane cutting.", "corn"),
+    problems: care("Brown tips can reflect low humidity, fluoride or salt buildup. Check water quality and fertilizer history, and inspect for thrips and mealybugs.", "corn"),
+  }),
+  aglaonema: profile("Aglaonema", "genus", ["Chinese evergreen", "Aglaonema 'Siam Aurora'"], {
+    light: care("Use diffuse light or bright indirect light and avoid scorching sun. This is genus-level guidance for indoor Chinese evergreens.", "aglaonema"),
+    watering: care("Keep the mix lightly moist during growth, allowing some drying between waterings. Reduce watering when growth slows and avoid cold water.", "aglaonema"),
+    substrate: context("Choose a draining indoor mix that can hold light moisture without staying saturated. Remove standing water from the saucer.", "aglaonema", "media"),
+    fertilization: context("Feed lightly during active growth and reduce feeding as growth slows. Fertilizer does not correct cold stress or a soggy root zone.", "aglaonema", "feed"),
+    propagation: care("Divide rooted clumps or take a stem cutting from healthy growth. Exact cultivar identity requires separate evidence.", "aglaonema"),
+    problems: care("Check excess moisture and cold drafts if leaves decline. Inspect for scale, mites, aphids or mealybugs before assuming a watering problem.", "aglaonema"),
+  }),
+  zebrina: profile("Tradescantia zebrina", "species", ["Tradescantia zebrina 'Zebrina Purple'"], {
+    light: care("Use bright filtered light. Good light helps foliage hold its color; very strong sun can wash out or damage foliage.", "zebrina"),
+    watering: care("Water thoroughly, let the mix dry between waterings and reduce frequency when growth slows. Keep foliage and crowns from sitting wet.", "zebrina"),
+    substrate: care("Use a loose, draining container mix that can hold some moisture. Avoid a container without a drainage outlet.", "zebrina", "media"),
+    fertilization: context("Feed modestly during active growth and reduce when the plant grows slowly. Do not use fertilizer to compensate for weak light.", "zebrina", "feed"),
+    propagation: care("Root healthy stem cuttings with nodes. Pinching and replanting rooted tips can restore a sparse pot.", "zebrina"),
+    problems: care("Long bare stems and fading color often accompany low light. Check light before watering more and prune stretched growth if needed.", "zebrina"),
+  }),
+  trailingTradescantia: profile("Tradescantia", "genus", ["trailing Tradescantia", "Tradescantia 'Nanouk'"], {
+    light: context("For trailing foliage types, start with bright filtered light. Check the actual response since species and variegated cultivars vary.", "tradescantia", "zebrina"),
+    watering: context("For typical indoor trailing types, check the upper mix and water when it has begun to dry. Avoid keeping the pot saturated.", "tradescantia", "zebrina"),
+    substrate: context("Use a loose container mix that keeps some moisture while draining freely. This guidance is for trailing types only.", "tradescantia", "media"),
+    fertilization: context("Feed lightly while trailing plants are putting on growth. Reduce feeding when light and growth decline.", "tradescantia", "feed"),
+    propagation: care("Most common trailing types root from stem nodes. Start with a healthy cutting containing a node rather than treating all leaf types alike.", "tradescantia", "zebrina"),
+    problems: context("Sparse, faded growth can signal weak light in common trailing forms. If the base is soft, check drainage and the length of time the mix stays wet.", "zebrina", "media"),
+  }),
+  hoya: profile("Hoya", "genus", ["wax plant"], {
+    light: care("Give common indoor hoyas bright filtered light. Insufficient light can prevent flowering; avoid exposing unacclimated leaves to harsh sun.", "hoya"),
+    watering: care("Water while actively growing, allowing the mix to start drying between waterings. Reduce frequency in cooler or dimmer conditions without prolonged drought.", "hoya"),
+    substrate: care("Use a freely draining, airy mix for typical epiphytic houseplant hoyas. Avoid upsizing to a pot that stays wet around a small root system.", "hoya"),
+    fertilization: care("Feed lightly in active growth and reduce or pause feeding in slower seasons. Hoyas generally need little fertilizer.", "hoya"),
+    propagation: care("Use stem cuttings with a node, or layer a vine. Root in water or an airy cutting medium. A rooted leaf alone does not reliably produce a vine.", "hoya"),
+    problems: care("Wet or very dry mix can stress hoyas and trigger bud drop. Check light when they will not bloom and leave old flower spurs on the vine.", "hoya"),
+  }),
+  rexBegonia: profile("Begonia Rex Cultorum Group", "horticultural-group", ["rex begonia", "Begonia rex-cultorum", "rex-type Begonia"], {
+    light: care("Use bright indirect light for rex-type foliage. Protect leaves from hot direct sun.", "rex", "rexHome"),
+    watering: care("Keep the mix lightly moist in active growth while avoiding waterlogging. Reduce watering as growth slows and keep the crown from sitting wet.", "rex", "rexHome"),
+    substrate: care("Use a light, draining potting mix in a shallow pot that suits the rhizome. Keep air available around the roots.", "rexHome", "rex"),
+    fertilization: care("Feed lightly during active growth, following foliage-begonia guidance and the product label. Reduce or stop while the plant is resting.", "rex", "rexHome"),
+    propagation: care("Use a healthy mature leaf or sections with a main vein touching a moist cutting medium. Pot up once small plantlets develop leaves.", "rex", "rexHome"),
+    problems: care("Watch for powdery mildew in humid, stagnant air and rot in soggy mix. Match humidity with ventilation rather than repeatedly wetting foliage.", "rex", "rexHome"),
+  }),
+  ruby: profile("Crassothonna capensis", "species", ["Othonna capensis", "ruby necklace", "string of rubies"], {
+    light: care("Give strong light and acclimate it to direct sun gradually. Bright conditions can deepen ruby color; green, stretched growth may indicate less light.", "ruby", "succulents"),
+    watering: context("Water thoroughly and let the mix dry between drinks. Judge how fast the container dries instead of setting a weekly interval.", "ruby", "succulents"),
+    substrate: care("Use a quickly draining cactus or succulent mix and a pot with a drainage hole.", "ruby", "succulents"),
+    fertilization: context("This succulent needs little feed. Use diluted fertilizer sparingly while growth is active and skip it when growth pauses.", "succulents"),
+    propagation: care("Root healthy stem cuttings in a draining succulent medium.", "ruby", "succulents"),
+    problems: care("Green or leggy growth can point to low light. Check soft stems and wet mix for rot; look for mealybugs rather than diagnosing by color alone.", "ruby", "succulents"),
+  }),
+};

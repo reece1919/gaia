@@ -11,6 +11,8 @@ on:
       - "botanical-journal.css"
       - "tests/botanical-journal.test.cjs"
       - "species-guide.js"
+      - "species-care*.mjs"
+      - "tests/species-care.test.mjs"
       - "group-learning.js"
       - "tests/learning-hub.test.cjs"
       - "learning-hub.css"
@@ -46,6 +48,7 @@ jobs:
       - run: node --check conservatory-dictation.js
       - run: node --test tests/nursery-retirement.test.cjs
       - run: node --test tests/learning-hub.test.cjs
+      - run: node --test tests/species-care.test.mjs
       - run: node --check botanical-journal.js
       - run: node --check botanical-journal-core.js
       - run: node --test tests/botanical-journal.test.cjs

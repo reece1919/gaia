@@ -113,5 +113,13 @@
     "109":"crassula","110":"aroidunresolved"
     // #111 Zoidberg is unidentified; a Sedum resemblance does not prove its family.
   };
-  window.GAIA_SPECIES_GUIDE = Object.freeze({taxa,byPlant});
+  const careTopics = Object.freeze({
+    light: "Light", watering: "Watering", substrate: "Substrate",
+    fertilization: "Fertilization", propagation: "Propagation", problems: "Common problems",
+  });
+  async function lookupCare(request) {
+    const {lookupSpeciesCare} = await import("./species-care.mjs?v=cw03-1");
+    return lookupSpeciesCare(request, {byPlant});
+  }
+  window.GAIA_SPECIES_GUIDE = Object.freeze({taxa,byPlant,careTopics,lookupCare});
 })();
