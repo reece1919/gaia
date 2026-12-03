@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "Nov 17, 2026",
+  "updatedAt": "Dec 2, 2026",
   "summaryNote": "tap for care, priorities & history",
   "recentCare": {
     "dateLabel": "NOV 17, 2026",
@@ -14786,13 +14786,13 @@
     },
     {
       "id": "102",
-      "name": "Loops",
+      "name": "Koopa",
       "species": "Peperomia sp. (possibly P. prostrata; unverified)",
-      "searchName": "loops trailing patterned peperomia / string of turtles-type 2026 plant swap",
+      "searchName": "koopa trailing patterned peperomia / string of turtles-type 2026 plant swap",
       "searchSpecies": "Peperomia sp. (possibly P. prostrata; unverified)",
       "status": "Watch",
       "photo": "swap-covers-2026/102-loops-swap-20261114.webp",
-      "photoAlt": "Loops · photographed at November 2026 plant swap",
+      "photoAlt": "Koopa · photographed at November 2026 plant swap",
       "newAddition": true,
       "pest": "unconfirmed",
       "added": "2026-11-14",
@@ -14881,7 +14881,7 @@
           },
           {
             "label": "Name",
-            "valueHtml": "Loops · chosen by owner Nov 16, 2026",
+            "valueHtml": "Koopa · owner-confirmed Dec 2, 2026 (originally entered as Loops Nov 16, 2026)",
             "style": ""
           },
           {
@@ -14913,11 +14913,15 @@
         "notes": [
           {
             "style": "care-entry",
-            "bodyHtml": "<strong>Nov 16, 2026 · New swap accession (#20):</strong> The owner confirmed <strong>Loops</strong>. User-supplied chat photo IMG_9333.jpeg was reviewed. Species and health notes above are visual and preliminary. No physical actions marked complete."
+            "bodyHtml": "<strong>Nov 16, 2026 · New swap accession (#20):</strong> The original entry recorded <strong>Loops</strong>, subsequently corrected to <strong>Koopa</strong> by the owner on Dec 2, 2026 (likely voice transcription error). User-supplied chat photo IMG_9333.jpeg was reviewed. Species and health notes above are visual and preliminary. No physical actions marked complete."
           },
           {
             "style": "care-entry",
             "bodyHtml": "<strong>Nov 17, 2026 · Catalog photo uploaded:</strong> Original user-supplied swap portrait resized to a web-optimized WebP and linked as this catalog cover. No private photo-journal record or care activity was inferred."
+          },
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 2, 2026 · Name corrected:</strong> The owner confirmed that the intended name for plant #102 is <strong>Koopa</strong>, referencing the turtle-like Koopas from Super Mario. Previous catalog name “Loops” was a transcription mistake. The plant identity and established photo were unchanged."
           }
         ]
       },
