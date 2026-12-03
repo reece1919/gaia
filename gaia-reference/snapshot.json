@@ -2,8 +2,8 @@
   "schema_version": 1,
   "read_only": true,
   "source": "GAIA owner-approved reference snapshot",
-  "generated_at": "2026-12-03T06:33:55.004Z",
-  "synced_at": "2026-12-03T06:33:55.028474+00:00",
+  "generated_at": "2026-12-03T13:28:05.007Z",
+  "synced_at": "2026-12-03T13:28:05.054325+00:00",
   "plant_count": 111,
   "comparison_ready_count": 52,
   "comparison_candidate_count": 91,
@@ -6433,7 +6433,7 @@
       }
     },
     {
-      "plant_id": "112",
+      "plant_id": "120",
       "name": "Shaw",
       "species": "Variegated Tradescantia sp. (species and cultivar unconfirmed)",
       "reference_photo": null,
