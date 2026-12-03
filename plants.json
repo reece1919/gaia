@@ -16239,6 +16239,163 @@
       "commonNames": [
         "Trailing starburst succulent"
       ]
+    },
+    {
+      "id": "112",
+      "name": "Shaw",
+      "species": "Variegated Tradescantia sp. (species and cultivar unconfirmed)",
+      "searchName": "shaw variegated tradescantia lime green dark green yellow small bedroom cutting cutthroat island william shaw",
+      "searchSpecies": "variegated tradescantia sp cultivar unconfirmed",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "Shaw · small variegated Tradescantia cutting photographed Dec 2, 2026; catalog cover not yet uploaded",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-02",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEWLY RECOGNIZED"
+        },
+        {
+          "style": "",
+          "label": "BEDROOM"
+        },
+        {
+          "style": "",
+          "label": "ID TO VERIFY"
+        },
+        {
+          "style": "",
+          "label": "PHOTO PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Allow the newly repotted cutting to settle in bright indirect light. Check drainage and actual soil moisture before watering. Compare its growth and leaves with known Tradescantia specimens before making a cultivar identification.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "<strong>Dec 2, 2026 owner photo and report:</strong> Small plant with a single purplish stem and approximately six leaves showing lime green and darker green, with some pale yellow-cream variegation. Some foliage appears curled or drooping in the image; root development, substrate moisture and pests have not been inspected. The owner reports repotting it from a thin, flexible nursery cup into a better pot of approximately the same size. Its origin is unknown.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Variegated Tradescantia-type cutting, exact species/cultivar unconfirmed. Not the cataloged Xemnas (#57): the owner positively identified Xemnas as a separate, still-present, fuller plant and confirmed this is not a cutting taken from him. Similar foliar variegation is not evidence of shared parentage.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "LOCATION",
+          "bodyHtml": "Bedroom, among newer propagations, reported Dec 2, 2026. Placement does not establish the cutting's acquisition date or source.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "LIGHT",
+          "bodyHtml": "Start with bright indirect light while it establishes; avoid sudden exposure to intense direct sun.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATER",
+          "bodyHtml": "Check moisture before watering; maintain moderate moisture while establishing, without leaving the mix saturated. Confirm pot drainage.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "SOIL",
+          "bodyHtml": "Small, well-draining potting mix suited to Tradescantia; verify the existing medium and root status before changing it again.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "WATCH",
+          "bodyHtml": "New leaves, rooting, stem firmness, curl/droop, leaf variegation and drainage after the repot.",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "PHOTO",
+          "bodyHtml": "User-supplied photo reviewed Dec 2, 2026 (IMG_2AC6524F-3C9F-4A11-94B5-921868590D76.jpeg). Original photo has not yet been uploaded as a public GAIA catalog cover; show the catalog's no-photo fallback until a genuine cover is attached.",
+          "pClass": "",
+          "style": ""
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog accession",
+            "valueHtml": "Dec 2, 2026",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Shaw · chosen by owner after William Shaw from <em>Cutthroat Island</em> (1995)",
+            "style": ""
+          },
+          {
+            "label": "Source / acquired",
+            "valueHtml": "Unknown; could be an older cutting or a newer acquisition",
+            "style": "unknown"
+          },
+          {
+            "label": "Location",
+            "valueHtml": "Bedroom",
+            "style": ""
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Dec 2, 2026 · owner reports moving cutting to a better pot of approximately the same size",
+            "style": ""
+          },
+          {
+            "label": "Root status",
+            "valueHtml": "Not confirmed",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Catalog cover photo",
+            "valueHtml": "Not yet uploaded; owner image reviewed in conversation",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 2, 2026 · Owner identification:</strong> Named <strong>Shaw</strong> after William Shaw in <em>Cutthroat Island</em>. A small lime/dark-green variegated Tradescantia-type cutting in the bedroom, of unknown provenance. Owner confirmed it is not a cutting from Xemnas (#57). Species identification is provisional."
+          },
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 2, 2026 · Owner-reported repot:</strong> Moved from a thin flexible nursery cup to a better container of approximately the same size. Drainage and roots not examined in this record. Photo examined, but not uploaded as a public GAIA cover."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "tradescantia",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Check top 1″",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Variegated inch plant",
+        "Tradescantia cutting"
+      ]
     }
   ],
   "dashboardTasks": [
