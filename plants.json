@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "Dec 2, 2026",
+  "updatedAt": "Dec 30, 2026",
   "summaryNote": "tap for care, priorities & history",
   "recentCare": {
     "dateLabel": "NOV 17, 2026",
@@ -16395,6 +16395,1878 @@
       "commonNames": [
         "Variegated inch plant",
         "Tradescantia cutting"
+      ]
+    },
+    {
+      "id": "121",
+      "name": "Unnamed — Dwarf Alberta spruce",
+      "species": "Picea glauca ‘Conica’ (owner confirmed)",
+      "searchName": "unnamed dwarf alberta spruce",
+      "searchSpecies": "picea glauca ‘conica’ (owner confirmed)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Temperate conifer; establish an appropriate seasonal overwintering location and assess moisture and exposure. Do not assume a tropical-houseplant regime.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Picea glauca ‘Conica’ (owner confirmed)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Gift; discussed by Dec 22, 2026; exact acquisition date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Gift; discussed by Dec 22, 2026; exact acquisition date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Temperate conifer; establish an appropriate seasonal overwintering location and assess moisture and exposure. Do not assume a tropical-houseplant regime. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "other",
+        "light": "very-bright",
+        "water": "moist",
+        "waterLabel": "Check moisture; avoid drying out",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Dwarf Alberta spruce",
+        "tiny conifer"
+      ]
+    },
+    {
+      "id": "122",
+      "name": "Unnamed — Ginseng ficus",
+      "species": "Ficus microcarpa ‘Ginseng’ (likely; owner confirmed acquisition)",
+      "searchName": "unnamed ginseng ficus",
+      "searchSpecies": "ficus microcarpa ‘ginseng’ (likely; owner confirmed acquisition)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-26",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Obtain a current baseline photograph and verify leaf condition, moisture, and drainage; exposed swollen roots were discussed in the purchase photographs.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Ficus microcarpa ‘Ginseng’ (likely; owner confirmed acquisition)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Purchased Dec 26, 2026, owner confirmed.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Purchased Dec 26, 2026, owner confirmed.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Obtain a current baseline photograph and verify leaf condition, moisture, and drainage; exposed swollen roots were discussed in the purchase photographs. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "tropical",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Top 1″ begins drying",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Ginseng ficus",
+        "banyan fig"
+      ]
+    },
+    {
+      "id": "123",
+      "name": "Unnamed — Rattlesnake plant",
+      "species": "Goeppertia insignis (syn. Calathea lancifolia; likely)",
+      "searchName": "unnamed rattlesnake plant",
+      "searchSpecies": "goeppertia insignis (syn. calathea lancifolia; likely)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Confirm label, check leaves for pests and acclimation stress; assess pot moisture and drainage.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Goeppertia insignis (syn. Calathea lancifolia; likely)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Tick Tock purchase confirmed by owner; exact date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Tick Tock purchase confirmed by owner; exact date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Confirm label, check leaves for pests and acclimation stress; assess pot moisture and drainage. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "prayer",
+        "light": "bright-indirect",
+        "water": "half-one",
+        "waterLabel": "Surface starts drying",
+        "soil": "moisture"
+      },
+      "commonNames": [
+        "Rattlesnake calathea",
+        "rattlesnake plant"
+      ]
+    },
+    {
+      "id": "124",
+      "name": "Unnamed — Black Pagoda lipstick plant",
+      "species": "Aeschynanthus longicaulis ‘Black Pagoda’ (likely)",
+      "searchName": "unnamed black pagoda lipstick plant",
+      "searchSpecies": "aeschynanthus longicaulis ‘black pagoda’ (likely)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Compare with original nursery label and photo; assess established trailing growth and drainage.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Aeschynanthus longicaulis ‘Black Pagoda’ (likely)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Plant Farm purchase, identified in at-home photographs shared Dec 29; exact purchase date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Plant Farm purchase, identified in at-home photographs shared Dec 29; exact purchase date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Compare with original nursery label and photo; assess established trailing growth and drainage. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Surface starts drying",
+        "soil": "airy"
+      },
+      "commonNames": [
+        "Black Pagoda lipstick plant",
+        "zebra basket vine"
+      ]
+    },
+    {
+      "id": "125",
+      "name": "Unnamed — Goldfish plant 1",
+      "species": "Nematanthus sp. (cultivar unconfirmed)",
+      "searchName": "unnamed goldfish plant 1",
+      "searchSpecies": "nematanthus sp. (cultivar unconfirmed)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Orange flowers seen in at-home purchase photo; cultivar Black Gold, Heidi Gold or Pele not verified. Check original tags.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Nematanthus sp. (cultivar unconfirmed)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Plant Farm purchase, identified in at-home photographs shared Dec 29; exact purchase date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Plant Farm purchase, identified in at-home photographs shared Dec 29; exact purchase date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Orange flowers seen in at-home purchase photo; cultivar Black Gold, Heidi Gold or Pele not verified. Check original tags. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Surface starts drying",
+        "soil": "airy"
+      },
+      "commonNames": [
+        "Goldfish plant",
+        "Nematanthus"
+      ]
+    },
+    {
+      "id": "126",
+      "name": "Unnamed — Trailing plant 2",
+      "species": "Unidentified trailing plant (possibly a second Nematanthus; unconfirmed)",
+      "searchName": "unnamed trailing plant 2",
+      "searchSpecies": "unidentified trailing plant (possibly a second nematanthus; unconfirmed)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Separate trailing specimen in purchase photo. Owner recalled more than one goldfish plant; exact identity, cultivar and whether there is another distinct specimen still require physical verification.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Unidentified trailing plant (possibly a second Nematanthus; unconfirmed)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Plant Farm purchase, identified in at-home photographs shared Dec 29; exact purchase date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Plant Farm purchase, identified in at-home photographs shared Dec 29; exact purchase date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Separate trailing specimen in purchase photo. Owner recalled more than one goldfish plant; exact identity, cultivar and whether there is another distinct specimen still require physical verification. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "other",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Check moisture and identity",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Trailing plant",
+        "possible goldfish plant"
+      ]
+    },
+    {
+      "id": "127",
+      "name": "Unnamed — Hoya cumingiana",
+      "species": "Hoya cumingiana (provisional)",
+      "searchName": "unnamed hoya cumingiana",
+      "searchSpecies": "hoya cumingiana (provisional)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Check nursery tag and pot condition before confirming identification; record baseline photo.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Hoya cumingiana (provisional)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Plant Farm purchase, discussed at the Dec 12 shopping visit and seen in at-home photographs shared Dec 29; exact acquisition date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Plant Farm purchase, discussed at the Dec 12 shopping visit and seen in at-home photographs shared Dec 29; exact acquisition date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Check nursery tag and pot condition before confirming identification; record baseline photo. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "vine",
+        "light": "bright-indirect",
+        "water": "almost-dry",
+        "waterLabel": "Check mix; mostly dry",
+        "soil": "chunky"
+      },
+      "commonNames": [
+        "Hoya",
+        "wax plant"
+      ]
+    },
+    {
+      "id": "128",
+      "name": "Unnamed — Hoya DS-70 Variegated",
+      "species": "Hoya ‘DS-70 Variegated’ (nursery-label identification, provisional for purchased specimen)",
+      "searchName": "unnamed hoya ds-70 variegated",
+      "searchSpecies": "hoya ‘ds-70 variegated’ (nursery-label identification, provisional for purchased specimen)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Compare to original label and distinguish from gifted variegated Hoya propagations; do not count cuttings as duplicates without inspecting.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Hoya ‘DS-70 Variegated’ (nursery-label identification, provisional for purchased specimen)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Plant Farm purchase, discussed at the Dec 12 shopping visit and seen in at-home photographs shared Dec 29; exact acquisition date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Plant Farm purchase, discussed at the Dec 12 shopping visit and seen in at-home photographs shared Dec 29; exact acquisition date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Compare to original label and distinguish from gifted variegated Hoya propagations; do not count cuttings as duplicates without inspecting. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "vine",
+        "light": "bright-indirect",
+        "water": "almost-dry",
+        "waterLabel": "Check mix; mostly dry",
+        "soil": "chunky"
+      },
+      "commonNames": [
+        "Hoya",
+        "DS-70 Variegated"
+      ]
+    },
+    {
+      "id": "129",
+      "name": "Unnamed — Hoya crassipetiolata Splash",
+      "species": "Hoya crassipetiolata ‘Splash’ (provisional)",
+      "searchName": "unnamed hoya crassipetiolata splash",
+      "searchSpecies": "hoya crassipetiolata ‘splash’ (provisional)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Verify nursery tag and current rooted/potted condition.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Hoya crassipetiolata ‘Splash’ (provisional)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Plant Farm purchase, discussed at the Dec 12 shopping visit and seen in at-home photographs shared Dec 29; exact acquisition date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Plant Farm purchase, discussed at the Dec 12 shopping visit and seen in at-home photographs shared Dec 29; exact acquisition date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Verify nursery tag and current rooted/potted condition. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "vine",
+        "light": "bright-indirect",
+        "water": "almost-dry",
+        "waterLabel": "Check mix; mostly dry",
+        "soil": "chunky"
+      },
+      "commonNames": [
+        "Hoya",
+        "crassipetiolata Splash"
+      ]
+    },
+    {
+      "id": "130",
+      "name": "Unnamed — Bolero Bicolor lipstick plant",
+      "species": "Aeschynanthus ‘Bolero Bicolor’ (provisional)",
+      "searchName": "unnamed bolero bicolor lipstick plant",
+      "searchSpecies": "aeschynanthus ‘bolero bicolor’ (provisional)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-30",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Variegated trailing foliage; confirm nursery label and current condition.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Aeschynanthus ‘Bolero Bicolor’ (provisional)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Plant Farm purchase, discussed at the Dec 12 shopping visit and seen in at-home photographs shared Dec 29; exact acquisition date unverified.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Plant Farm purchase, discussed at the Dec 12 shopping visit and seen in at-home photographs shared Dec 29; exact acquisition date unverified.",
+            "style": "unknown"
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Variegated trailing foliage; confirm nursery label and current condition. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Surface starts drying",
+        "soil": "airy"
+      },
+      "commonNames": [
+        "Lipstick plant",
+        "Bolero Bicolor"
+      ]
+    },
+    {
+      "id": "131",
+      "name": "Unnamed — Purple shamrock",
+      "species": "Oxalis triangularis (likely)",
+      "searchName": "unnamed purple shamrock",
+      "searchSpecies": "oxalis triangularis (likely)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-05",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Monitor growth or dormancy; inspect current pot and roots only as warranted.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Oxalis triangularis (likely)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Monitor growth or dormancy; inspect current pot and roots only as warranted. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Check moisture and dormancy",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Purple shamrock",
+        "false shamrock"
+      ]
+    },
+    {
+      "id": "132",
+      "name": "Unnamed — Clivia",
+      "species": "Clivia miniata (label-based)",
+      "searchName": "unnamed clivia",
+      "searchSpecies": "clivia miniata (label-based)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-05",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Previously discussed as a rescue; owner reported no loss as of Dec 30. Current root health and condition unassessed.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Clivia miniata (label-based)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Previously discussed as a rescue; owner reported no loss as of Dec 30. Current root health and condition unassessed. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "one-two",
+        "waterLabel": "Check seasonal growth and drying",
+        "soil": "airy"
+      },
+      "commonNames": [
+        "Clivia",
+        "bush lily"
+      ]
+    },
+    {
+      "id": "133",
+      "name": "Unnamed — Swap Syngonium",
+      "species": "Syngonium podophyllum (species likely; cultivar unconfirmed)",
+      "searchName": "unnamed swap syngonium",
+      "searchSpecies": "syngonium podophyllum (species likely; cultivar unconfirmed)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-05",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Owner confirmed division: one specimen currently potted and one start in water. Only the potted specimen is registered here; division date unknown.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Syngonium podophyllum (species likely; cultivar unconfirmed)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Owner confirmed division: one specimen currently potted and one start in water. Only the potted specimen is registered here; division date unknown. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "aroid",
+        "light": "bright-indirect",
+        "water": "one-two",
+        "waterLabel": "Top 1–2″ begins drying",
+        "soil": "chunky"
+      },
+      "commonNames": [
+        "Arrowhead plant",
+        "Syngonium"
+      ]
+    },
+    {
+      "id": "134",
+      "name": "Unnamed — Chinese money plant",
+      "species": "Pilea peperomioides (likely)",
+      "searchName": "unnamed chinese money plant",
+      "searchSpecies": "pilea peperomioides (likely)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-05",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Obtain baseline photo; verify identification and assess soil, drainage and rooting.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Pilea peperomioides (likely)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Obtain baseline photo; verify identification and assess soil, drainage and rooting. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "pilea",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Check top 1″",
+        "soil": "airy"
+      },
+      "commonNames": [
+        "Chinese money plant",
+        "pancake plant"
+      ]
+    },
+    {
+      "id": "135",
+      "name": "Unnamed — Cane begonia",
+      "species": "Begonia cane-type hybrid (provisional)",
+      "searchName": "unnamed cane begonia",
+      "searchSpecies": "begonia cane-type hybrid (provisional)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-05",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Confirm identity and condition from current specimen; exact cultivar unknown.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Begonia cane-type hybrid (provisional)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Confirm identity and condition from current specimen; exact cultivar unknown. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "flowering",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Surface starts drying",
+        "soil": "airy"
+      },
+      "commonNames": [
+        "Cane begonia",
+        "angel wing begonia"
+      ]
+    },
+    {
+      "id": "136",
+      "name": "Unnamed — Possible caladium",
+      "species": "Unconfirmed tropical foliage plant (Caladium bicolor hybrid or prayer-plant relative possible)",
+      "searchName": "unnamed possible caladium",
+      "searchSpecies": "unconfirmed tropical foliage plant (caladium bicolor hybrid or prayer-plant relative possible)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-05",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Distinguish Caladium from Calathea-type foliage; do not infer dormancy or apply species-specific care until identity is established.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Unconfirmed tropical foliage plant (Caladium bicolor hybrid or prayer-plant relative possible)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Distinguish Caladium from Calathea-type foliage; do not infer dormancy or apply species-specific care until identity is established. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "other",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Check moisture and identity",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Possible caladium",
+        "tropical foliage"
+      ]
+    },
+    {
+      "id": "137",
+      "name": "Unnamed — Swap foliage plant",
+      "species": "Unidentified foliage plant (possible Plectranthus verticillatus or Kohleria; unconfirmed)",
+      "searchName": "unnamed swap foliage plant",
+      "searchSpecies": "unidentified foliage plant (possible plectranthus verticillatus or kohleria; unconfirmed)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-05",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Earlier swap review raised both possible Swedish ivy and Kohleria; eight arrivals were reported and nine suggested. Register one unresolved slot pending physical reconciliation, not two unverified specimens.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Unidentified foliage plant (possible Plectranthus verticillatus or Kohleria; unconfirmed)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Earlier swap review raised both possible Swedish ivy and Kohleria; eight arrivals were reported and nine suggested. Register one unresolved slot pending physical reconciliation, not two unverified specimens. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "other",
+        "light": "bright-indirect",
+        "water": "one",
+        "waterLabel": "Check moisture and identity",
+        "soil": "well-drained"
+      },
+      "commonNames": [
+        "Unidentified swap plant",
+        "possible Swedish ivy or Kohleria"
+      ]
+    },
+    {
+      "id": "138",
+      "name": "Unnamed — Aloe pup",
+      "species": "Aloe vera (provisional)",
+      "searchName": "unnamed aloe pup",
+      "searchSpecies": "aloe vera (provisional)",
+      "status": "Watch",
+      "photo": "",
+      "photoAlt": "",
+      "newAddition": true,
+      "pest": "unconfirmed",
+      "added": "2026-12-05",
+      "tags": [
+        {
+          "style": "",
+          "label": "NEW ACCESSION"
+        },
+        {
+          "style": "",
+          "label": "NAME PENDING"
+        },
+        {
+          "style": "",
+          "label": "BASELINE PENDING"
+        }
+      ],
+      "sections": [
+        {
+          "label": "NEXT ACTION",
+          "bodyHtml": "Verify identity and root establishment before dividing or changing media.",
+          "pClass": "",
+          "style": "full next-action"
+        },
+        {
+          "label": "CURRENT CONDITION",
+          "bodyHtml": "Current physical condition, rooting, and pest status have not been assessed in this reconciliation. No care action is inferred from acquisition or photographs.",
+          "pClass": "",
+          "style": "full"
+        },
+        {
+          "label": "IDENTIFICATION",
+          "bodyHtml": "Aloe vera (provisional)",
+          "pClass": "",
+          "style": ""
+        },
+        {
+          "label": "ACQUISITION",
+          "bodyHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+          "pClass": "",
+          "style": "full"
+        }
+      ],
+      "history": {
+        "facts": [
+          {
+            "label": "Catalog entry",
+            "valueHtml": "Dec 30, 2026",
+            "style": ""
+          },
+          {
+            "label": "Acquisition",
+            "valueHtml": "Dec 5, 2026 plant swap; date reported by owner.",
+            "style": ""
+          },
+          {
+            "label": "Name",
+            "valueHtml": "Unnamed · permanent name pending",
+            "style": "unknown"
+          },
+          {
+            "label": "Last repotted",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Last watered",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          },
+          {
+            "label": "Pest inspection",
+            "valueHtml": "Not recorded",
+            "style": "unknown"
+          }
+        ],
+        "notes": [
+          {
+            "style": "care-entry",
+            "bodyHtml": "<strong>Dec 30, 2026 · Reconciled acquisition:</strong> Verify identity and root establishment before dividing or changing media. No unconfirmed care event was recorded."
+          }
+        ]
+      },
+      "cardCare": {
+        "type": "succulent",
+        "light": "very-bright",
+        "water": "fully-dry",
+        "waterLabel": "Dry thoroughly",
+        "soil": "gritty"
+      },
+      "commonNames": [
+        "Aloe pup",
+        "aloe"
       ]
     }
   ],
