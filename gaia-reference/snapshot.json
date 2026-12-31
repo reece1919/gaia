@@ -2,8 +2,8 @@
   "schema_version": 1,
   "read_only": true,
   "source": "GAIA owner-approved reference snapshot",
-  "generated_at": "2026-12-30T22:46:54.399Z",
-  "synced_at": "2026-12-30T22:46:54.426674+00:00",
+  "generated_at": "2026-12-31T03:42:29.468Z",
+  "synced_at": "2026-12-31T03:42:29.488666+00:00",
   "plant_count": 111,
   "comparison_ready_count": 52,
   "comparison_candidate_count": 91,
@@ -1648,6 +1648,13 @@
       "pot": null,
       "soil_observations": [],
       "care_events": [
+        {
+          "plant_id": "15",
+          "action_type": "prune",
+          "happened_on": "2026-12-15",
+          "note": "Owner reported completing two pruning cuts in the evening of Dec 15 (Spokane local time). Removed material was divided into three cuttings in separate water jars; propagation leaflets were reduced by roughly half. Owner reconfirmed Tywin was trimmed Dec 28; no separate second pruning event established.",
+          "created_at": "2026-12-30T23:49:05.102374+00:00"
+        },
         {
           "plant_id": "15",
           "action_type": "inspect",
@@ -4095,6 +4102,13 @@
       "pot": null,
       "soil_observations": [],
       "care_events": [
+        {
+          "plant_id": "40",
+          "action_type": "note",
+          "happened_on": "2026-12-30",
+          "note": "Owner reported on December 30, 2026 that Loki has died. Actual date of death and cause are unknown. Preserve historical plant and care records; exclude from living-collection inventory after catalog reconciliation.",
+          "created_at": "2026-12-30T23:46:17.125369+00:00"
+        },
         {
           "plant_id": "40",
           "action_type": "inspect",
